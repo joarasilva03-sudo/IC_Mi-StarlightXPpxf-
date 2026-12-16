@@ -43,7 +43,7 @@ CAL                                      [red_law_option]
    7                                     [N_chains]
   10                                     [NEX0s_base = N_base in EX0s-fits]
  0   0   1        0   2.0   8.829E+01    [Clip-Bug, RC-Crash & Burn-In warning-flags, n_censored_weights, wei_nsig_threshold & wei_limit]
-     4      4.408      0.796      0.072  [idt_all, wdt_TotTime, wdt_UsrTime & wdt_SysTime (sec)]
+     4      4.377      0.797      0.065  [idt_all, wdt_TotTime, wdt_UsrTime & wdt_SysTime (sec)]
 
 ## Synthesis Results - Best model ##
 

@@ -5,7 +5,7 @@
 ./saida/                                         [out_dir]
 -2007200                                         [your phone number]
 5735                                             [llow_SN]
-5755                                            [lupp_SN]
+5755                                             [lupp_SN]
 3750                                             [Olsyn_ini]
 6150                                             [Olsyn_fin]
 1.0                                              [Odlsyn]
@@ -22,3 +22,5 @@ ngc1651_ascii.txt ngc1651.config Base.MILES.72.txt Masks.EmLines.SDSS.gm CAL 0.0
 #erro: At line 1456 of file /home/cid/StarlightChains_v04.for (coloquei none ao inves de um arquivo.txt 0 na mascara)
 #erro: At line 922 of file /home/cid/StarlightChains_v04.for (arquivo configuracao vazio)
 #erro: [ReadSpecWithHeader] BUG! N > Nl_max!!        25000 Numero de linhas das bases acima de 25000 reduzimos para 24999
+
+

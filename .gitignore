@@ -17,3 +17,5 @@ __pycache__/
 *.pyc
 
 !ngc1850/
+
+!ngc1983/

@@ -1,0 +1,17 @@
+# Ignora outras pastas por padrao ate voce liberar
+/*
+
+# Libera apenas o .gitignore e a pasta do objeto atual
+!.gitignore
+!ngc1651/
+
+# Bloqueia arquivos pesados e temporarios dentro dos objetos
+BasesDir/
+boot_starlight_*/
+*.exe
+*.fits
+*.tar.gz
+*.npz
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
